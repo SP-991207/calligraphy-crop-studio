@@ -9,6 +9,8 @@ html = (root / "template.html").read_text(encoding="utf-8")
 replacements = {
     "__PRESET__": json.dumps(preset, ensure_ascii=False).replace("</", "<\\/"),
     "__IMAGE__": preset["imageData"],
+    "__PROJECT_ENGINE__": (root / "project-engine.js").read_text(encoding="utf-8"),
+    "__PAGES_UI__": (root / "pages-ui.js").read_text(encoding="utf-8"),
     "__DETECTOR__": (root / "auto-boundaries.js").read_text(encoding="utf-8"),
     "__AUTO_UI__": (root / "auto-ui.js").read_text(encoding="utf-8"),
     "__EXPORT_ENGINE__": (root / "export-engine.js").read_text(encoding="utf-8"),
