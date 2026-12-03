@@ -32,6 +32,7 @@ jobs:
           node --check check-syntax.js
           node tests/auto-boundaries.test.cjs
           node tests/export-engine.test.cjs
+          node tests/project-engine.test.cjs
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
